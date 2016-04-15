@@ -11,6 +11,7 @@ PATTY takes a text corpus as input and produces a taxonomy of textual patterns a
 • Subsumption and synonym mining. The last step is to arrange the patterns into groups of synonyms and in a hierarchy based on hypernymy/hyponymy relations between patterns. For semantic generalization, the main difficulty in generating semantic subsumptions is that the support sets may contain spurious pairs or be incomplete, thus destroying crisp set inclusions. To overcome this problem, we designed a notion of a soft set inclusion, in which one set S can be a subset of another set B to a certain degree. We thus produce a weighted graph
 
 
+```bash
 function map(i, di)
 List S ← all sentences from document (di)
 for s ∈ S do
@@ -22,7 +23,7 @@ P ← dependencyPaths(∀(ei
 for p ∈ P do
 emit(ei
 , p, ej , pos)
-
+```
 
 ## [A lemon lexicon for DBpedia](https://github.com/ag-sc/lemon.dbpedia)
 
