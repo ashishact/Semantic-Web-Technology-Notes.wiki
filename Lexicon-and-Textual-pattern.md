@@ -18,11 +18,9 @@ for s ∈ S do
 NE ← detect named entities in s
 if |NE| > 1
 G ← generateDepedencyGraph(s)
-P ← dependencyPaths(∀(ei
-, ej ) ∈ NE)
+P ← dependencyPaths(∀(ei, ej ) ∈ NE)
 for p ∈ P do
-emit(ei
-, p, ej , pos)
+emit(ei, p, ej , pos)
 ```
 
 ## [A lemon lexicon for DBpedia](https://github.com/ag-sc/lemon.dbpedia)
